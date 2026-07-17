@@ -32,7 +32,7 @@
 ### Запуск сервера
 
 ```bash
-git clone <repo>
+git clone https://github.com/haus200123/printermonitor.git
 cd printermonitor
 docker compose up -d --build
 ```
