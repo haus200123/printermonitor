@@ -1,0 +1,4 @@
+pywin32==308
+WMI==1.5.1
+requests==2.32.3
+pyinstaller==6.11.1
