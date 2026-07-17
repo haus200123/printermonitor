@@ -12,7 +12,7 @@
 
 ```bash
 # Клонировать репозиторий
-git clone <repo-url> /opt/printermonitor
+git clone https://github.com/haus200123/printermonitor.git /opt/printermonitor
 cd /opt/printermonitor
 
 # Настроить переменные (опционально)
